@@ -19,7 +19,7 @@ L-System fractal engine, bounded Logo DSL compiler, CNC pen-plotter toolpath opt
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/cyber-turtle-studio.git
+git clone https://github.com/NullAITech/cyber-turtle-studio.git
 cd cyber-turtle-studio
 
 # Start the web workstation (http://127.0.0.1:8129)
